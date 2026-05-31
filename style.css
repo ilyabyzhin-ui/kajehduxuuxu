@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    overflow-x: hidden;
+}
+
+.bg {
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at top left, #00ff99 0%, transparent 30%),
+        radial-gradient(circle at bottom right, #00aaff 0%, transparent 30%);
+    opacity: 0.15;
+    z-index: -1;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: #00ff99;
+    text-shadow: 0 0 20px #00ff99;
+}
+
+.subtitle {
+    margin-top: 15px;
+    color: #ccc;
+    font-size: 1.2rem;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #00ff99;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.timeline {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #181818;
+    border: 1px solid #2c2c2c;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.emoji {
+    font-size: 2rem;
+}
+
+.card h2 {
+    margin: 10px 0;
+    color: #00ff99;
+}
+
+.quote {
+    margin-top: 15px;
+    color: #ffcf66;
+    font-style: italic;
+}
+
+.legend {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.legend h2 {
+    color: #00ff99;
+    margin-bottom: 15px;
+}
+
+#factBox {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto 60px;
+    text-align: center;
+    background: #181818;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    font-size: 1.1rem;
+}
